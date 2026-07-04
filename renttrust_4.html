@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RentTrust — Rental Defaulter Registry</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0F1A33">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="RentTrust">
+<meta name="application-name" content="RentTrust">
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIlJlbnRUcnVzdCBcdTIwMTQgRGVmYXVsdGVyIFJlZ2lzdHJ5IiwgInNob3J0X25hbWUiOiAiUmVudFRydXN0IiwgInN0YXJ0X3VybCI6ICIuIiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiMwRjFBMzMiLCAidGhlbWVfY29sb3IiOiAiIzBGMUEzMyIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQU1BQUFBREFDQUlBQUFEZHZ2dFFBQUFIaGtsRVFWUjRuTzNkYVd3VlZSaUE0WFBiZ2wzWUNpcXhLQ2hCS0JTd3NhSEtJb3VVcXFBczZnL0JpSm9naVNKZ0VTcktJaWlnYmFXa29KRzRvS2pnamdaQlNKRlZ3U0xLVGlrRUNJdUlocVZBRU52Uzl2b0RnOUNnenZqZHVlZk9PZS96azU0WnZwQ1hNelAzM3JhQitrbHBDdnBjMWVsejNTT0lST2tlQVA1R1FEcjVmZnRSQkFRaEF0TEdnTzFIRVpBdVp0U2pDQWhDQkFRUkF0TEFtT3VYSWlBSUVWQzRtYlQ5S0FLQ0VBR0ZsV0hianlJZ0NCRVFSQWdvZk15N2Zpa0NnaEFCUVlTQUlFSkFZV0xrRFpBaUlBZ1JFRVFJQ0NJRUJCRUNnZ2dCaFlPcGoyQ0tnQ0JFUUJBaElJZ1FFRVFJQ0NJRUJCRUNnZ2dCUVlTQUlFSkFFQ0VnaUJBUVJBZ0lJZ1FFRVFJS2g2UHI3dE05Z2xjSUNDSUVCQkVDZ2dnQlFZU0FJRUpBWVdMcWd4Z0JRWVNBSUVKQUVDR2c4REh5Tm9pQUlFSkFFQ0dnc0RMdktrWkFFQ0dnY0ROc0V5SWdpQkNRQmladFFnUUVFUUtDQ0FIcFljeFZqSUMwTWFNaEFvSUlBZWxrd0NaRVFCQWhJTTM4dmdrUmtINitiaWhHOXdDWG1QUDZ0SHY3WmdwUEVnd0d6MVZXbnFzNDkvdlpzcE9uVHBlZVBQM0xrZDhPSGpxeVo5K0JiVHQyN3l6WlcxNVI0ZmFjczE2WjhOREFmc0xCUEpVeC9QQ0JYeXZELy9kR1ZrQWhFUWdFYXRlcVZidFdyWVNFK0t1dmFsampxMlhsRlVVL2JDNWMvdDJDaGN0Ky9lMm9sZ2xOWXQwbExQYUsydDF2UzU4MmFWVHhqNHZuejVtZWxwcWlleUovc3k2Z0M2S2lvbnJmMFczNTRybXpDMTVvMUxDQjduSDh5dDZBTG5qZy90NnJscnpmdGsxTDNZUDRFZ0VwcGRSMTExN3oxYWV6MnlTMzBEMkkveERRWHhJYjFQdnduZnk2ZFJOMEQrSXpCUFMzWmsyVEpvOGJvWHNLbnlHZ1N3d2UyUCtHWnRmcW5zSlBDT2dTTVRIUmd3ZjExejJGbnhCUVRmS1h3cTBTcUorVXBudUd2N2w2SzJQRW1DbnZ6Zit5eGgvR3hjVW14TWMxU1dxYzNMSjV6KzRkZTJkMnExTW4zdTBZN1c2NTU5RFBSOXdlZFZtM3BxY3UvZUl0aDR1M0YrL3UwbXZRWmI4VXNiKzIxN1FkNkk4L3lvNGRMOTJ5cmVUano3OGVPbnhDYXFkK0N4WVd1ajFKdTVTSWUwMG9ZdDl3TlMyZ0dvNGRMeDB5YlB6aXBhdGNIUldaOTlHUjJaRGhBU21scXF1cm41MlVYMWxaNWZ5UXhNVDYzczBqRVlFTm1SK1FVdXJnb1Y5KzJyekQrZnFFdUZqdmhoRTZ1dTYraU1ySWlvQ1VVcHZjQkZSZWNjNjdTVUlpY2hxeUphRGpKMDQ2WDN6eTFHblBCZ21aQ05tS2JBa29PanJhK2VKangwdTlteVMwdEdka1MwQU4zWHppWit2MlhaNE40Z21OR2RrU1VJZWIyenBjV1ZaV1hseXl4OU5oUEtJbEl5c0NhdEc4NlUzdGtoMHVMbHkrMXRVemY2UUpjMFlHZnFpK2h1am9xSmRmR0IwVjVmUy95cnZ6Rm5nNlQzaGNhTWpyOTBBTUQ2angxWTN5WDNvMm8wY25oK3MzYlNsZXVXYTlweU9GbWRjbG1SWlFiT3dWZFJMaW15UTFidDJxZVVhUHpyMHp1OGJIeHprOHRxcXFlbVQyMUdBdzZPbUV1bHg4WFF0aFRENE9hR2JlK0psNTQwTjR3b2xUQ256My9QWC8xTGhKY3R2VHhZZjdPS0RRbWo1enptdHZ6Tk05aFI2U20yNENVbVZsNWFQSDVYencwVUxkZy9pUzdRR3RXRjMwM09UOGtsMzdkQS9pVjVZR1ZGVlZ2V0oxMGF6Wjc2OVp1MEgzTFA1bVkwRDdEeHgrUEd2UzkrczM2UjdFQkZhOEVsM0Q5YzJhTEZudzVtY2Z6SFQrOGpUK2lZMEJuWmZSbzlQeVJYTkhEWDlVOXlEK1ptOUFTcW1ZbU9pSlk0Y1Y1STRMQkFLNlovRXJxd002NytFSEIwd2NPMHozRkg1RlFFb3BsZlhrSS8zdnp0QTloUy81K0NuczRtOHNEQVFDQ1FseFZ6WktUR2w5WStidG5RZjA3Vld2YmgxWFo1dVI4MXpSaGkzODBEdTNETm1CZ3NIZ21UTm45eDg0dkhqcHFwSFpVMU03OXB2L3lWZXV6cERZb0Y3dWkyTThHczlnaGdSVXc0blNVMDlrVFo2YSs3cXJvL3IydWIxYmwzU1BSaktWbVFHZGwxZnc5dHg1WDdnNlpPcnpUL0ZFNW9ySkFTbWxucG1RdDJmZlFlZnIyN1pweWQyMEs0WUhWRlplTVdMTUZGZUhqSDE2cVBQUHY4TDhmNmwxUlJ1WEZLNXh2cjdWalRjTXVJZE55Q256QTFKS1RYN3AxZXJxYXVmcng0d2N3cDJRUTFZRVZMSjczNWVMdm5HK1BybFY4MzU5ZW5vM2owbXNDRWdwbFZmd3RxdFB5MmRuc1FrNVlrdEFPMHYyTGxxeTB2bjZOc2t0K3R6WjNiTnh6R0ZMUUVxcG5CbHZ1ZHFFbnNsNnpMdGhqR0ZSUU51TGR5OWQ5cTN6OWUxU1d0NlYyZFc3ZWN4Z1VVQktxWndaYjdwYXp5YjBuK3dLYVBQV25ZVXIxanBmbjlxKzlSMDl1M2czandIc0NrZ3BsWnZ2YmhQS0hzVW05RytzQytqSFRkdFhyQzV5dmo0dE5jWDV6MmF3a0hVQkthVnlYZDRKWldjTjhXZ1NBOWdZVU5HR0xhNituekE5clgyUHJyZDRONCt2MlJpUTRuRXNkQ3dOYU8zM0c5Y1ZiWFMrL3RiMDFLNmRPM2czajM5WkdwQlNLbWVHMDEraWN4NmIwR1ZGMXE5N2d1L1l1d01oSkFnSUlnUUVFUUtDQ0FGQmhJQWdRa0FRSVNDSUVCQkVDQWdpQkFRUkFvSUlBVUdFZ0NCQ1FCQWhJSWdRRUVRSUNDSUVCQkVDZ2dnQlFZU0FJRUpBRUNFZ2lCQVFSQWdJSWdRRUVRS0NDQUZCaElBZ1FrQVFJU0NJRUJCRUNBZ2lCQVFSQW9JSUFVR0VnQ0JDUUJBaElJZ1FFRVFJQ0NJRUJCRUNnZ2dCUVlTQUlFSkFFQ0VnaUJBUVJBZ0lJZ1FFRVFLQ0NBRkJoSUFnUWtBUUlTQ0lFQkJFQ0FnaUJBUVJBb0lJQVVHRWdDQkNRQkFoSUlnUUVFUUlDQ0ovQXJIZXlFRUFKTUhoQUFBQUFFbEZUa1N1UW1DQyIsICJzaXplcyI6ICIxOTJ4MTkyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAiYW55IG1hc2thYmxlIn0sIHsic3JjIjogImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBZ0FBQUFJQUNBSUFBQUI3R2tPdEFBQVZrVWxFUVZSNG5PM2RaNWlWOVozSDRXRWFNRFJSUVVBU3NRU3hvS3drUkZsZGU2ellVRVN4bTFYc2lxYnNKaXF4eGNRU3dTQXFXSWhnQWNYRWJtS0NXQWtFSTVvb05tSkZ4YzVRWmlneiswSXYxMHNqQWpQbi9KL24vTzdiZCtwYy8rK0xtZm1jNXpsbFduVG8xcmNNQ0tsVC96dFNUeUNsOHRRREFFaERBQ0FvRC84UkFJakliMy9LQkFBZ0xBR0FjRHo4NTFNQ0FCQ1VBRUFzSHY3ek9RRUFDRW9BSUJBUC8va2lBWUFvL1BiblN3UUFJQ2dCZ0JBOC9PZXJCQUFnS0FHQTB1ZmhQLytXQUFBRUpRQlE0ano4NStzSUFFQlFBZ0FRbEFCQUtYUC9oeFVRQUlDZ0JBQktsb2YvckpnQUFBUWxBRkNhUFB6bkd3a0FRRkFDQUJDVUFFQUpjditIbFNFQUFFRUpBSlFhRC85WlNRSUFFSlFBQUFRbEFGQlMzUDloNVFrQVFGQUNBQkNVQUVEcGNQK0hWU0lBQUVFSkFFQlFBZ0Fsd3YwZlZwVUFBQVFsQUFCQkNRQ1VBdmQvV0EwQ0FCQ1VBQUFFSlFDUWUrNy9zSG9FQUNBb0FRQUlTZ0FBZ2hJQXlEZFBBTERhQkFBZ0tBRUFDRW9BQUlJU0FJQ2dCQUJ5ekRQQU5JVUFBQVFsQUFCQkNRQkFVQUlBRUpRQVFGNTVCcGdtRWdDQW9BUUFJQ2dCQUFoS0FBQ0NFZ0NBb0FRQWNzbExnR2c2QVFBSVNnQUFnaElBZ0tBRUFDQW9BUUFJU2dBQWdoSUFnS0FFQUNBb0FZRDg4UzR3bW9VQUFBUWxBQUJCQ1FCQVVBSUFFSlFBQUFRbEFBQkJDUUJBVUFJQUVKUUFBQVFsQUFCQkNRQkFVQUlBRUpRQUFBUWxBQUJCQ1FCQVVBSUFFSlFBQUFRbEFBQkJDUUJBVUFJQUVKUUFBQVFsQUFCQkNRQkFVQUlBRUpRQUFBUWxBSkEvN3oweE1QVUVTb0VBQUFRbEFBQkJDUUJBVUFJQUVKUUFBQVFsQUFCQkNRQkFVQUlBRUpRQVFDNTVMeGhOSndBQVFRa0FRRkFDQUJDVUFBQUVKUUFBUVFrQTVKVVhBdEZFQWdBUWxBQUFCQ1VBQUVFSkFFQlFBZ0E1NW5sZ21rSUFBSUlTQUlDZ0JBQWdLQUVBQ0VvQUlOODhEOHhxRXdDQW9BUUFJQ2dCQUFoS0FDRDNQQTNBNmhFQWdLQUVBQ0FvQVlCUzRDNFFxMEVBQUlJU0FJQ2dCQUJLaEx0QXJDb0JBQWhLQUFDQ0VnQW9IZTRDc1VvRUFDQW9BUUFJU2dDZ3BMZ0x4TW9UQUlDZ0JBQWdLQUdBVXVNdUVDdEpBQUNDRWdBb1FTNENXQmtDQUJDVUFBQUVKUUJRbXR3RjRoc0pBRUJRQWdBbHkwVUFLeVlBQUVFSkFKUXlGd0dzZ0FBQUJDVUFBRUVKQUpRNGQ0SDRPZ0lBRUpRQVFPbHpFY0MvSlFBQVFRa0FoT0FpZ0s4U0FJQ2dCQUNpY0JIQWx3Z0FCS0lCZkpFQUFBUWxBQkNMaXdBK0p3QUFRUWtBaE9NaWdFOEpBRUJRQWdBUnVRaWdUQUFnTEExQUFBQ0NFZ0NJeTBWQWNBSUFFSlFBUUdndUFpSVRBSWhPQThJU0FJQ2dCQUJ3RVJDVUFBQmxaUm9RVW1YcUFSSHRzRjIvMzk5NlZlb1ZxMm41OG9aUC8xbTJiSGxkZlgxOS9aTEZkZlVMRnk2cVhiQ3d0bmJoSi9NWGZQRGhSKzkvOE5IN0gzejA3cnZ2di9YMnZMZm12dnZ4Si9OVHIxNVpjMTk2dEthbWRlb1ZyS3dySjMweWN1TEhxVmZrbUFDd2Fpb3F5aXNxeXN1cXlzckt5dHEyclZtWkwxbXdZTkcvWG50enpxdHZ2RExuOWRrdnpubHU5aXN2dmZ4cS9aSWxoUjBLZkJNQm9PRGF0cTNwdlZuUDNwdjEvUHpmTEYyMjdMbm5YMzVxMW5NelpqNzcrTFNacjcwK04rRThDRXNBU0tDcXNuTEwzcjIyN04zcjZNTU9LQ3NyZTJ2dXUxTWZtLzdnUTQ5TmVlU3Y4MnNYcEY0SFVRZ0E2YTNiYloxREJ3MDRkTkNBcGN1V1RYMTArcDEzUDNUUC9WTSttVitiZWhlVU9LOENJa09xS2l0MzJiSC9xTXZQZWVIcEI2Kzk4dnh0dCttYmVoR1VNZ0VnaTFxMXJCNTB3QjczM0g3TlkzKzYrWkNEOXE2c3JFaTlDRXFRQUpCcG0yL2FjL1FWdy8vMnlPUkREdHE3b3NLM0t6UW5QMUhrUUkvMTFoMTl4ZkNwRDR6dnYvVldxYmRBNlJBQWNtUHpUWHZlZDhlMVYvM20zQTd0MjZYZUFxVkFBTWlaUXdjTm1EYmx0bjU5dDBnOUJISlBBTWlmcmwwNjMzUEhOVU1PM2lmMUVNZzNBU0NYcXF1cVJsMSt6c1hubmVVRlFyRGFCSUFjRzNyczRMR2pMaXd2OTIwTXE4TlBEdm0yMzk2N2pQajF6MUt2Z0Z3U0FITHY4RVAydmZEY00xS3ZnUHdSQUVyQlNjY05PZmFJQTFPdmdKd1JBRXJFaGVlZXNmRjMxays5QXZKRUFDZ1JyVnExSFBQYkM2cXJxbElQZ2R3UUFFckhGcHR2L0w4L0dwcDZCZVNHQUZCU1RqenUwRzkxNzVwNkJlU0RBRkJTcXF1cWZqcnN2MU92Z0h3UUFFck40QVAzN3JsUmo5UXJJQWNFZ0ZKVFVWSCtrMkhIcFY0Qk9TQUFsS0FCZSs3WWNZMzJxVmRBMWdrQUphaTZxbXJndnJ1bFhnRlpKd0NVcGtNSERVZzlBYkpPQUNoTlcvWFoxRlBCc0dJQ1FNbmFlY2YrcVNkQXBsV21Ia0JSOWR2K3dCZGZmbldWdnFTOHZMeTZxcktxdXFwMXE1WnJkbHlqWThjT1hkZnB0SDZQN3V1djEzMkx6VGZlcE5lR1ZaVVovUzdhZHV1dFJvKzVPZlVLeUs2TS91aVNIUTBORFhYMVMrcnFsOVRXTHB6MzNvZGYrcTh0cTZ1LzE3ZjNicnRzdS9jZU82Ni9YdmNrQzcvT050Ly9qeFl0V2pRMk5xNzhsM1Q3em5hRjI5TkV6LzcxN2lSdmNyNWkxTGpoRjEyNTJsL2VxZjhkelRpRzV1VVdFRTFTdjJUSlkwL09QUHY4RVZ2OTUvNzdERHJoZ1ljZVRiM28vNjNac1VPdmpUZEl2U0s2OTU0WW1Ib0NYMHNBYUI2TmpZMlBQRDVqOEpGbjdMN2ZzYk5mbkpONnptZSsvOTB0VTA5QUE3SkxBR2htMDJiTTJtR1B3OGZmZWxmcUlXVmxaV1ViOU1qV1hhbXczbnRpb0F4a2tBRFEvT3JxNms4Kzg3eFIxMDVJUGFRc2EwOUxCS2NCV1NNQUZNclB6N3ZpM2djZVRydGhmVmNBR2FNQm1TSUFGRXBqWStNSnB3Ly82Z3VIaXFuSHR3VWdjOXdPeWc0Qm9JRG0xeTVveWlzSW02NXQyNW8xT3ZoVXVDelNnQ3dRQUFwcjR1VDczcHI3YnNJQmJkcTBUbmc2SzZBQnlRa0FoYlZzMmZJYmJrcjVWcUEyTlFLUVhXNEhwU1VBRk56ZDkwOUplSHFOQUdTZUJxUWlBQlRjQ3kvOTYvVTM1cVk2WFFCeXdhVkFFZ0pBTVR3MTY3bFVSOWUwYnBYcWFGYVZCaFNaQUZBTXM1NmRuZXJvNWN1WHB6cWExZUJTb0pnRWdHSjQ0ODIzVXgxZFY3OGsxZEdzTmcwb0RnR2dHTjVNOTByUSt2cjZWRWZURkM0RmlrQUFLSWI1OHhla09uclJvcnBVUjlOME1sQlFBa0F4MU5VbGV4Zys3NzBQVWgxTmM5R0FBaEVBaW1ISjBxV3B6djNvNC9sSmpxWjV1UlFvQkFHZ0dGcTNhcG5rM0huelBsaWxQd2xKeHNsQTh4SUFpcUZWb2dDODlucXlONkJST0RMUVhBU0FZbGg3clk1SnpuM3VoWmVUbkVzUnlFRFRDUURGMEszck9rbk9mWDcySzBuT3BXaGtvQ2tFZ0dMb3NkNjZTYzc5eDNNdkpUbVhJcE9CMVNNQUZFT2YzcHNVLzlERmkrdWVmdWI1NHA5TEtqS3dxZ1NBZ2lzdkw5K3F6NmJGUDNmYWpGbXBYbjVLUWpLdzhpcFRENkQwOWV2YmU2MDExeWordVk4KzhiZmlIMHBHZk42QVR2MVQvajJpakhNRlFNSHR1OWZPU2M2OSs3Ni9KRG1YVEhGQnNBS3VBQ2lzbXByV1F3YnZVL3h6bi9uSEN5Kzk4bHJ4enlXYlhCRDhXNjRBS0t5aHh3NXUzNjV0OGMrOS9mY1BGdjlRc3M4RndSZTVBcUNBMXUyMnpsbW5IbFA4Yyt2cTZpZmNkbGZ4enlVdlhCQjhTZ0FvbE9xcXFodXUvbVdTUDhsNzYrMzNmdkRoeDhVL2w5d0pYZ0lCb0NBcUt5dEdqL2hGdjc1YkZQL29ob2FHcThiY1hQeHp5YlV2M2hlS0V3TUJvUGwxYU4vdW1wRy8ySDNYLzBweStzMFQ3M254NVZlVEhFMXBpSE5aSUFBMHM5MTIzdmF5WC82MCs3cGRrcHkrYU5IaUMzNTFWWktqS1QwbGYxa2dBRFNQaW9yeVhYZmE5dFNoaC9YZmVxdUVNeTRaY2QwNzg5NVBPSUJTVlpJeEVBQ2FwSFhyVnR2MDYvT0RuYmNkc01lTzYzWkw4NUdmbjV2eDFMTWpSLzh1N1FZaStPb0xTZk9TaEM4dEZ3QytRWXNXTGFxcnFxcXFLMnRhdDFxejR4b2RPM2JvMXFWVGovVzZiOUNqKzVhOWUyMnk4VVlWRlpsNE44bml4WFZEVHoxMytmS0cxRU9JS0p0SitNWjNQQWhBTE5PbjNwNTZRcUdjTk95OFYvNzFldW9WOEprVi9QSnQzalkwNVgxdEFrQXB1UGp5YXlmZjljZlVLMkNsWk9ldHlKbTRlSWVtdUdYU1BiKzZmRXpxRlpBL0FrQyszVHp4N3BPR25kZlkySmg2Q09TUEFKQmo0eWJjZWZLWjV6YzBlT0lYVm9mbkFNaWxob2FHNFJmOTFvcytvU2tFZ1B6NVpIN3Q4YWVjODhCRGo2WWVBdm5tRmhBNTg4ampNN2JaNldDLy9hSHBYQUdRR3dzWExycmdrcXV2SG51THAzeWhXUWdBK1RCeDh2M25uRC9DNS94QU14SUFzdTdoUjZkZmRNblYwMmMrazNvSWxCb0JJTHNlbXZMRXIzOHoxcTkrS0JBQklITSttVjk3eTZSN3J4czM2YVZYWGt1OUJVcVpBSkFWUzVjdG0vTElYeWYvNGNFLzNQdVh4WXZyVXMrQjBpY0FaTUxNcC85NTV2OWMvUFF6ejZjZUFvRjRId0NaMExmUFpnL2ZmOU8wS1JQUFBQV1libDA3cDU0RElRZ0FHZEtyNXdabi8rVEVaNmJkUGVhM0YyelNhOFBVYzZERUNRQ1pVMWxaY2REK3V6LytwMXRHWHpHOHl6cWRVcytCa2lVQVpGUjVlZmtoQiswOWZlcWtJNGZzbjNvTGxDWUJJTlBhdDJzNzR0Yy9tM0RkcFd0MGFKOTZDNVFhQVNBSDl0cDloNmtQak4vNE8rdW5IZ0lsUlFESWgvVyszZTJQZDEyL1hmL3ZwaDRDcFVNQXlJME83ZHROR2o5eTV4MjJTVDBFU29RQWtDZXRXbGJmZk1ObE8yelhML1VRS0FVQ1FNNjBySzRlUC9iU0xUYmZPUFVReUQwQklIL2F0cTJaZU5NSWJ4R0FKaElBY3FsTDU3VW5YSDlweStycTFFTWd4d1NBdk9yYlo3T0x6ejhyOVFySU1RRWd4NDQrN0lCOTk5bzU5UXJJS3g4SEhVdS83UTk4OGVWWFYvei90S3l1YnRteXVsMjdOcDA3cmRXMVM2ZWVHL1hvMVhQRHJiKzNaWS8xMWkzS3hsVXo4dEtmejNqcTJibHZ6MHM5QlBKSEFQaXkraVZMNnBjc21WKzc0SzI1Ny81OVZ0bDlEMDc5OU45MzdkSjU3OTEzMkgvQUx2MjMzaXJ0d2kvcTBMN2RsWmVlUFhESUthbUhRUDY0QmNUS2V2dWRlV051bkxqbndPTzIzbW5RTFpQdWFXaG9TTDNvTXp2dnNNMFJoKzZYZWdYa2p3Q3d5bWEvTU9lRTA0ZjMzMlh3dE9sUHA5N3ltZlBQUHExenB6VlRyNENjRVFCVzArd1g1dXc1OExoekx4eTVmSG42UzRFTzdkdGRjTTRacVZkQXpnZ0FxNitob1dIRVZiOGJkTVJwaXhZdFRyMmxiTkFCZS9pb09GZ2xBa0JUL2ZuaEp3ODQ5T1FGQ3hhbEhsTDJxL1BQcXFqd0xRMHJ5MDhMeldEYWpGbURqenBqeWRLbGFXZHMybXVqSXc3WkwrMEd5QkVCb0hrODl1VE1rNGVkbDNwRjJjOStmRUxidGpXcFYwQStDQUROWnVMayswZVB1VG50aHJYWDZuakswTVBUYm9DOEVBQ2EwemtYakp3Kzg1bTBHMDQrYmtpbnRiMGtGTDZaQU5DY2xpNWJOdlRVY3hjdnJrdTRvVTJibWpOUFBTYmhBTWdMQWFDWnpYbjFqZUVYWFpsMnc5R0hIOUMxUytlMEd5RDdCSURtTitiR1NUT2YvbWZDQVMycnE4ODQrYWlFQXlBWEJJRG0xOURRTU95bnYwejdEdUVqaCt6bklnQldUQUFvaUZuUHpoNTM4NTBKQjdTc3JqN3R4Q01TRG9Ec0V3QUs1ZUxMcmtuNzl1Q2podXp2RStKZ0JRU0FRcG4zM29janJocVhjRUNyVmkyOUp3QldRQUFvb0t2RzN2TCtCeDhsSEhEc0VRZXUyYkZEd2dHUVpRSkFBUzFjdUdqazZKc1NEcWlwYVgzaWNVTVNEb0FzRXdBS2E4eU5FK2U5OTJIQ0FjY2ZmWENIOXUwU0RvRE1FZ0FLYS9IaXVsSFhqazg0b0YyN05rT1BIWnh3QUdTV0FGQndZOGZkL3RISDh4TU9HUHJEUTN4RUtIeVZBRkJ3Q3hjdXVucnNMUWtIZEZ5ai9RK1BQQ2poQU1nbUFhQVlycjd1MXRyYWhRa0huSHo4WWExYnQwbzRBREpJQUNpR1QrYlhqcmx4WXNJQmE2L1Y4ZWpERGtnNEFESklBQ2lTVWRkT1NQdTM0MDg5NGZDVzFkVUpCMERXQ0FCRjhzR0hIOTh3Zm5MQ0FWM1c2WFQ0SWZzbUhBQlpJd0FVejVXamI2cXJYNUp3d09rbkhWbFZXWmx3QUdTS0FGQTg3OHg3Zi95dGYwZzRvUHU2WFFZZnRGZkNBWkFwQWtCUlhURnEzTkpseXhJT0dIYkswUlVWdnUyaHJFd0FLTEkzMzNybnR0dnZTemhnL2ZXNkg3VC83Z2tIUUhZSUFNVjIrWlUzcFAxalljTk9PYWE4M0hjK0NBQkZOK2ZWTnliZjljZUVBM3B1MUdQZnZYWk9PQUF5UWdCSTRMS1IxemMyTmlZYzhLUFRqMjNSb2tYQ0FaQUZBa0FDczErY2M4LzlVeElPMkxUWFJudnV0bjNDQVpBRkFrQWFsNHk0THUyQUg1MTJiTm9Ca0p3QWtNWXovM2pod1Q4L2xuQkFueTAyMlhXbi9na0hRSElDUURLWFhwSDZJdUQwSDZZZEFHa0pBTW5NZU9yWnFZOU5UemlnWDk4dHR0KzJYOElCa0pZQWtOSWw2UzhDUEJOQVhBSkFTbzg5T1hQYTlLY1REdGgybTc1YjkrdVRjQUFrSkFBa2R1bkk2OU1PK0xGbkFvaEtBRWpzb1NsUC9IM1djd2tIN0xUOTFuMzdiSlp3QUtRaUFLU1gvQ0xBTXdIRUpBQ2tkOStEVTUrYi9YTENBYnZ2K2wrOU4rdVpjQUFrSVFDazE5alllRm55aTREVFBCTkFPQUpBSnR4NTkwTXZ2Zkphd2dFRDl0eXhWODhORWc2QTRoTUFNcUdob2VIeUsyOUlPS0JGaXhabm5ucE13Z0ZRZkFKQVZreTY4LzdYWHArYmNNQUIrL3hndy9XL25YQUFGSmtBa0JYTGxpMi9ZdFNOQ1FkVVZKUVBPK1dvaEFPZ3lBU0FESmx3MjkxdnZ6TXY0WUNEQis3MTdXOTFTemdBaWtrQXlKQWxTNWVPR0gxVHdnR1ZsUlZubkh4VXdnRlFUQUpBdHR3NGZ2Sjc3MytZY01DUWd3ZDA3ZEk1NFFBb0dnRWdXK3JxNmtkZE95SGhnT3FxcXROT1BDTGhBQ2dhQVNCenhvNmI5TkhIOHhNT09HckkvcDA3clpsd0FCU0hBSkE1Q3hZc3V1YTZXeE1PYU5XcTVTbEREMDg0QUlwREFNaWkwV052cWExZG1IREFNWWNQWExOamg0UURvQWdFZ0N6NlpIN3QySEdURWc1bzA2Ym14T09HSkJ3QVJTQUFaTlNvYXljc1hseVhjTUR4UngvY29YMjdoQU9nMEZwMDZOWTM5UVlBRW5BRkFCQ1VBQUFFSlFBQVFRa0FRRkFDQUJDVUFBQUVKUUFBUVFrQVFGQUNBQkNVQUFBRUpRQUFRUWtBUUZBQ0FCQ1VBQUFFSlFBQVFRa0FRRkFDQUJDVUFBQUVKUUFBUVFrQVFGQUNBQkNVQUFBRUpRQUFRUWtBUUZBQ0FCQ1VBQUFFSlFBQVFRa0FRRkFDQUJDVUFBQUVKUUFBUVFrQVFGQUNBQkNVQUFBRUpRQUFRUWtBUUZBQ0FCQ1VBQUFFSlFBQVFRa0FRRkFDQUJDVUFBQUVKUUFBUVFrQVFGQUNBQkNVQUFBRUpRQUFRUWtBUUZBQ0FCQ1VBQUFFSlFBQVFRa0FRRkFDQUJDVUFBQUVKUUFBUVFrQVFGQUNBQkNVQUFBRUpRQUFRUWtBUUZBQ0FCQ1VBQUFFSlFBQVFRa0FRRkFDQUJDVUFBQUVKUUFBUVFrQVFGQUNBQkNVQUFBRUpRQUFRUWtBUUZBQ0FCQ1VBQUFFSlFBQVFRa0FRRkFDQUJDVUFBQUVKUUFBUVFrQVFGQUNBQkNVQUFBRUpRQUFRUWtBUUZBQ0FCQ1VBQUFFSlFBQVFRa0FRRkFDQUJDVUFBQUVKUUFBUVFrQVFGQUNBQkNVQUFBRUpRQUFRUWtBUUZBQ0FCQ1VBQUFFSlFBQVFRa0FRRkFDQUJDVUFBQUVKUUFBUVFrQVFGQUNBQkNVQUFBRUpRQUFRUWtBUUZBQ0FCQ1VBQUFFSlFBQVFRa0FRRkFDQUJDVUFBQUVKUUFBUVFrQVFGQUNBQkNVQUFBRUpRQUFRUWtBUUZBQ0FCQ1VBQUFFSlFBQVFRa0FRRkFDQUJDVUFBQUVKUUFBUVFrQVFGQUNBQkNVQUFBRUpRQUFRUWtBUUZBQ0FCQ1VBQUFFSlFBQVFRa0FRRkFDQUJDVUFBQUVKUUFBUVFrQVFGQUNBQkNVQUFBRUpRQUFRUWtBUUZBQ0FCQ1VBQUFFSlFBQVFRa0FRRkFDQUJDVUFBQUVKUUFBUVFrQVFGQUNBQkNVQUFBRUpRQUFRUWtBUUZBQ0FCQ1VBQUFFSlFBQVFRa0FRRkFDQUJDVUFBQUVKUUFBUVFrQVFGQUNBQkNVQUFBRUpRQUFRUWtBUUZBQ0FCQ1VBQUFFSlFBQVFRa0FRRkFDQUJDVUFBQUVKUUFBUVFrQVFGQUNBQkRVL3dFUEFLeWhTMnNMd1FBQUFBQkpSVTVFcmtKZ2dnPT0iLCAic2l6ZXMiOiAiNTEyeDUxMiIsICJ0eXBlIjogImltYWdlL3BuZyIsICJwdXJwb3NlIjogImFueSBtYXNrYWJsZSJ9XX0=">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0F1A33;
+    --navy-2:#16244A;
+    --primary:#2454E0;
+    --primary-dark:#1B3EB8;
+    --bg:#F3F5F9;
+    --surface:#FFFFFF;
+    --line:#E3E7EF;
+    --text:#161B26;
+    --mute:#68708A;
+    --risk-high:#D6392E;
+    --risk-med:#C9820F;
+    --risk-low:#188A50;
+    --risk-high-bg:#FDECEC;
+    --risk-med-bg:#FDF3E3;
+    --risk-low-bg:#E7F7ED;
+    --font-b:'Inter',-apple-system,'Segoe UI',sans-serif;
+    --font-m:'IBM Plex Mono',monospace;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:var(--font-b);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--primary);}
+  ::selection{background:var(--primary); color:#fff;}
+
+  /* ---------- Top bar (app shell) ---------- */
+  .shell{min-height:100vh; display:flex; flex-direction:column;}
+  .topbar{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:0 28px; height:60px; background:var(--surface); color:var(--text);
+    border-bottom:1px solid var(--line); flex-shrink:0;
+  }
+  .brand{display:flex; align-items:center; gap:10px; font-size:17px; font-weight:800; letter-spacing:-.2px;}
+  .brand .mark{
+    width:30px; height:30px; border-radius:8px; background:var(--primary); color:#fff;
+    display:flex; align-items:center; justify-content:center; font-family:var(--font-m); font-size:12px; font-weight:600;
+  }
+  .brand small{font-family:var(--font-b); font-size:11px; letter-spacing:.3px; color:var(--mute); font-weight:500; margin-left:8px; text-transform:none;}
+  .who{display:flex; align-items:center; gap:14px; font-size:13.5px; color:var(--text); font-weight:500;}
+  .who .badge{
+    font-size:10.5px; font-weight:700; letter-spacing:.4px; padding:4px 10px; border-radius:999px; text-transform:uppercase;
+  }
+  .badge.admin{background:#EFE7FB; color:#6B33C7;}
+  .badge.approved{background:var(--risk-low-bg); color:var(--risk-low);}
+  .badge.pending{background:var(--risk-med-bg); color:var(--risk-med);}
+  .who button{
+    background:var(--bg); border:1px solid var(--line); color:var(--text); font-family:var(--font-b); font-size:13px; font-weight:600;
+    padding:7px 14px; border-radius:7px; cursor:pointer;
+  }
+  .who button:hover{background:#EAEDF3;}
+
+  .body-area{flex:1; display:flex;}
+  .sidebar{
+    width:230px; background:var(--navy); padding:20px 12px; flex-shrink:0;
+  }
+  .nav-item{
+    display:flex; align-items:center; gap:11px; padding:10px 14px; font-size:13.5px; cursor:pointer; color:#9AA5C4;
+    border-radius:8px; font-weight:600; margin-bottom:2px; transition:background .12s;
+  }
+  .nav-item .n{font-family:var(--font-m); font-size:10.5px; color:#4C588A; width:16px;}
+  .nav-item:hover{background:rgba(255,255,255,0.06); color:#fff;}
+  .nav-item.active{color:#fff; background:var(--primary);}
+  .nav-item.active .n{color:#C9D6FF;}
+
+  .main{flex:1; padding:34px 42px; max-width:1040px;}
+  .main h1{font-size:23px; margin:0 0 5px 0; font-weight:800; letter-spacing:-.3px;}
+  .subtle{color:var(--mute); font-size:13.5px; margin:0 0 26px 0; max-width:640px; line-height:1.55;}
+
+  /* ---------- Login screen ---------- */
+  .login-wrap{min-height:100vh; display:flex;}
+  .login-left{
+    flex:1; background:linear-gradient(160deg,var(--navy) 0%, var(--navy-2) 60%, #1D3B8C 100%); color:#fff; padding:64px 56px;
+    display:flex; flex-direction:column; justify-content:space-between; position:relative; overflow:hidden;
+  }
+  .login-left::after{
+    content:''; position:absolute; right:-120px; top:-120px; width:360px; height:360px; border-radius:50%;
+    background:radial-gradient(circle, rgba(80,120,255,0.28), transparent 70%);
+  }
+  .login-left .brand{font-size:22px;}
+  .login-left .brand .mark{width:34px; height:34px; font-size:13px; border-radius:9px;}
+  .login-tag{font-size:28px; line-height:1.35; max-width:440px; margin-top:48px; font-weight:800; letter-spacing:-.5px;}
+  .login-tag em{color:#7FA0FF; font-style:normal;}
+  .feature-list{margin-top:38px; display:flex; flex-direction:column; gap:16px; position:relative; z-index:1;}
+  .feature-list .f{display:flex; gap:12px; align-items:flex-start; font-size:13.5px; color:#C4CDE6; line-height:1.5;}
+  .feature-list .f .ico{
+    width:26px; height:26px; border-radius:7px; background:rgba(255,255,255,0.1); flex-shrink:0;
+    display:flex; align-items:center; justify-content:center; font-size:13px; margin-top:1px;
+  }
+  .feature-list .f b{color:#fff; display:block; font-size:13.5px; margin-bottom:1px;}
+  .login-foot{font-size:11px; color:#7482A6; line-height:1.6; position:relative; z-index:1;}
+
+  .login-right{flex:1; background:var(--surface); display:flex; align-items:center; justify-content:center; padding:40px;}
+  .auth-card{width:100%; max-width:400px;}
+  .tabs{display:flex; background:var(--bg); border-radius:10px; padding:4px; margin-bottom:26px;}
+  .tab{flex:1; text-align:center; padding:9px 0; font-size:13px; font-weight:700; letter-spacing:.1px; cursor:pointer; color:var(--mute); border-radius:8px;}
+  .tab.active{color:var(--text); background:var(--surface); box-shadow:0 1px 3px rgba(20,30,60,0.12);}
+  .auth-card h2{font-size:20px; margin:0 0 3px 0; font-weight:800; letter-spacing:-.3px;}
+  .auth-card .hint{font-size:12.5px; color:var(--mute); margin-bottom:20px;}
+
+  label{display:block; font-size:12px; font-weight:700; color:var(--text); margin:14px 0 6px;}
+  label .req{color:var(--risk-high); margin-left:2px;}
+  input, select, textarea{
+    width:100%; padding:9px 12px; border:1px solid var(--line); border-radius:8px; background:var(--surface);
+    font-family:var(--font-b); font-size:13.5px; color:var(--text);
+  }
+  textarea{resize:vertical; min-height:64px;}
+  input:focus, select:focus, textarea:focus{outline:none; border-color:var(--primary); box-shadow:0 0 0 3px rgba(36,84,224,0.14);}
+  .row2{display:grid; grid-template-columns:1fr 1fr; gap:12px;}
+  .row3{display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px;}
+
+  .btn{
+    display:inline-block; background:var(--primary); color:#fff; border:none; padding:10px 18px; font-size:13.5px;
+    font-weight:700; border-radius:8px; cursor:pointer; font-family:var(--font-b); letter-spacing:.1px;
+    box-shadow:0 1px 2px rgba(36,84,224,0.25);
+  }
+  .btn:hover{background:var(--primary-dark);}
+  .btn.full{width:100%; margin-top:20px;}
+  .btn.ghost{background:var(--surface); color:var(--text); border:1px solid var(--line); box-shadow:none;}
+  .btn.ghost:hover{background:var(--bg);}
+  .btn.small{padding:6px 13px; font-size:12px;}
+  .btn.danger{background:var(--risk-high); box-shadow:0 1px 2px rgba(214,57,46,0.25);}
+  .btn.danger:hover{background:#B62E24;}
+  .btn.ok{background:var(--risk-low); box-shadow:0 1px 2px rgba(24,138,80,0.25);}
+  .btn.ok:hover{background:#136B3D;}
+  .btn:disabled{opacity:.45; cursor:not-allowed;}
+
+  .msg{padding:10px 13px; border-radius:8px; font-size:12.5px; margin-bottom:14px; border:1px solid; font-weight:500;}
+  .msg.err{background:var(--risk-high-bg); border-color:#F4C6C2; color:#A32A21;}
+  .msg.ok{background:var(--risk-low-bg); border-color:#B9E6C9; color:#136B3D;}
+  .msg.info{background:var(--risk-med-bg); border-color:#F2DFB0; color:#8A5D0B;}
+
+  /* ---------- Cards ---------- */
+  .card{
+    background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:20px 22px; margin-bottom:14px;
+    box-shadow:0 1px 2px rgba(20,30,60,0.04);
+  }
+  .card-head{display:flex; justify-content:space-between; align-items:flex-start; gap:14px; margin-bottom:12px; padding-bottom:12px; border-bottom:1px solid var(--line);}
+  .card-head h3{font-size:16px; margin:0; font-weight:700; letter-spacing:-.1px;}
+  .card-head .meta{font-size:11.5px; color:var(--mute); margin-top:3px;}
+  .tag{
+    font-size:10.5px; font-weight:700; letter-spacing:.3px; text-transform:uppercase; padding:4px 10px; border-radius:999px;
+    display:inline-block; white-space:nowrap;
+  }
+  .tag.risk-high{background:var(--risk-high-bg); color:var(--risk-high);}
+  .tag.risk-med{background:var(--risk-med-bg); color:var(--risk-med);}
+  .tag.risk-low{background:var(--risk-low-bg); color:var(--risk-low);}
+  .tag.status-pending{background:var(--risk-med-bg); color:var(--risk-med);}
+  .tag.status-verified{background:var(--risk-low-bg); color:var(--risk-low);}
+  .tag.status-settled{background:#E7ECFB; color:#2F4EBF;}
+  .tag.status-disputed{background:var(--risk-high-bg); color:var(--risk-high);}
+  .grid-fields{display:grid; grid-template-columns:repeat(3,1fr); gap:12px 22px; font-size:12.5px; margin:14px 0;}
+  .grid-fields div b{display:block; font-size:10.5px; text-transform:uppercase; letter-spacing:.4px; color:var(--mute); font-weight:600; margin-bottom:3px;}
+  .amount{font-family:var(--font-m); font-weight:600;}
+  .card-actions{display:flex; gap:8px; margin-top:14px; border-top:1px solid var(--line); padding-top:14px;}
+  .evidence-note{font-size:12.5px; color:var(--mute); background:var(--bg); padding:10px 12px; border-radius:8px; margin-top:8px;}
+  .evidence-note b{color:var(--text); font-weight:700;}
+  .doc-grid{display:flex; flex-wrap:wrap; gap:10px; margin-top:8px;}
+  .doc-chip{
+    position:relative; width:92px; border:1px solid var(--line); border-radius:8px; background:var(--surface);
+    overflow:hidden; cursor:pointer; font-size:10.5px;
+  }
+  .doc-chip img{width:100%; height:64px; object-fit:cover; display:block; background:var(--bg);}
+  .doc-chip-name{padding:5px 6px; color:var(--mute); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  .doc-chip-file{display:flex; flex-direction:column; align-items:center; padding-top:10px;}
+  .doc-chip-ico{
+    width:34px; height:34px; border-radius:7px; background:var(--risk-high-bg); color:var(--risk-high); font-weight:800; font-size:10px;
+    display:flex; align-items:center; justify-content:center; margin-bottom:6px;
+  }
+  .doc-chip-x{
+    position:absolute; top:3px; right:3px; width:18px; height:18px; border-radius:50%; border:none; background:rgba(0,0,0,0.55);
+    color:#fff; font-size:12px; line-height:1; cursor:pointer; padding:0;
+  }
+
+  .empty{
+    text-align:center; padding:56px 20px; color:var(--mute); font-size:14px;
+    border:1.5px dashed var(--line); border-radius:12px; background:var(--surface);
+  }
+  .disclaimer{
+    font-size:11.5px; color:var(--mute); background:var(--bg); border:1px solid var(--line); border-radius:8px;
+    padding:12px 14px; margin:24px 0; line-height:1.5;
+  }
+  .search-bar{display:flex; gap:10px; margin-bottom:22px;}
+  .search-bar input{flex:1;}
+  .stat-row{display:flex; gap:14px; margin-bottom:22px;}
+  .stat{background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:16px 18px; flex:1; box-shadow:0 1px 2px rgba(20,30,60,0.04);}
+  .stat .num{font-family:var(--font-m); font-size:23px; font-weight:700; color:var(--text);}
+  .stat .lab{font-size:11px; text-transform:uppercase; letter-spacing:.4px; color:var(--mute); margin-top:3px; font-weight:600;}
+  table{width:100%; border-collapse:collapse; font-size:13px; background:var(--surface); border-radius:12px; overflow:hidden;}
+  th{text-align:left; font-size:10.5px; text-transform:uppercase; letter-spacing:.4px; color:var(--mute); font-weight:700; padding:11px 14px; background:var(--bg); border-bottom:1px solid var(--line);}
+  td{padding:11px 14px; border-bottom:1px solid var(--line); vertical-align:top;}
+  tr:last-child td{border-bottom:none;}
+  tr:hover td{background:#FAFBFD;}
+
+  .modal-overlay{
+    position:fixed; inset:0; background:rgba(15,26,51,0.55); display:flex; align-items:center; justify-content:center;
+    z-index:1000; padding:20px;
+  }
+  .modal-box{background:var(--surface); border-radius:14px; padding:24px 26px; max-width:380px; width:100%; box-shadow:0 20px 50px rgba(0,0,0,0.3);}
+  .modal-box h3{margin:0 0 12px 0; font-size:17px; font-weight:800;}
+  .modal-body{font-size:13.5px; color:var(--mute); line-height:1.6; margin-bottom:18px;}
+  .modal-body ol{margin:0; padding-left:20px;}
+  .modal-body li{margin-bottom:8px;}
+  .modal-body b{color:var(--text);}
+  .install-link{font-size:12.5px; font-weight:600; color:var(--primary); cursor:pointer; display:inline-flex; align-items:center; gap:5px; margin-top:16px;}
+</style>
+</head>
+<body>
+<div id="app"></div>
+
+<script>
+/* ============================================================
+   RentTrust — Rental Defaulter Registry (MVP demo)
+   Data lives in Claude artifact persistent storage (shared),
+   so it is a genuinely shared registry across everyone who
+   opens this artifact.
+   ============================================================ */
+
+const ADMIN_EMAIL = 'admin@renttrust.demo';
+const ADMIN_PASS  = 'admin123';
+
+let session = null;        // {type:'admin'} or {type:'dealer', ...dealerRecord}
+let view = 'search';       // current nav tab
+let authTab = 'login';     // 'login' | 'register'
+let flashMsg = null;       // {type, text}
+
+// ---------- storage helpers ----------
+// window.storage is only available inside Claude's artifact preview.
+// If this file is opened directly (double-clicked, served elsewhere),
+// fall back to an in-memory store so the app still works —
+// it just won't persist across a page reload in that case.
+const memoryStore = {};
+let usingFallbackStorage = false;
+function hasRealStorage(){
+  return typeof window !== 'undefined' && window.storage && typeof window.storage.get === 'function';
+}
+async function storageGet(key){
+  if(hasRealStorage()){
+    try{ return await window.storage.get(key, true); }
+    catch(e){ return null; }
+  }
+  usingFallbackStorage = true;
+  return memoryStore[key] !== undefined ? { key, value: memoryStore[key], shared:true } : null;
+}
+async function storageSet(key, value){
+  if(hasRealStorage()){
+    return await window.storage.set(key, value, true);
+  }
+  usingFallbackStorage = true;
+  memoryStore[key] = value;
+  return { key, value, shared:true };
+}
+async function loadList(key){
+  try{
+    const res = await storageGet(key);
+    return res && res.value ? JSON.parse(res.value) : [];
+  }catch(e){ return []; }
+}
+async function saveList(key, list){
+  const res = await storageSet(key, JSON.stringify(list));
+  if(!res) throw new Error('Storage write failed for "'+key+'"');
+  return res;
+}
+async function getDealers(){ return loadList('dealers'); }
+async function getDefaulters(){ return loadList('defaulters'); }
+async function getAudit(){ return loadList('auditlog'); }
+async function addAudit(actor, action, details){
+  const log = await getAudit();
+  log.unshift({ id: 'A'+Date.now(), ts: new Date().toISOString(), actor, action, details });
+  await saveList('auditlog', log.slice(0,500));
+}
+function uid(prefix){ return prefix + Date.now().toString(36) + Math.random().toString(36).slice(2,6); }
+function fmtDate(iso){ if(!iso) return '—'; const d=new Date(iso); return d.toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric'}); }
+function fmtAmt(n){ n = Number(n)||0; return '₹' + n.toLocaleString('en-IN'); }
+function maskPan(pan){
+  if(!pan) return '—';
+  pan = pan.trim().toUpperCase();
+  if(pan.length < 4) return '*'.repeat(pan.length);
+  return pan.slice(0,2) + '*'.repeat(Math.max(0,pan.length-4)) + pan.slice(-2);
+}
+function daysOverdue(endDate){
+  if(!endDate) return 0;
+  const d = Math.floor((Date.now() - new Date(endDate).getTime())/86400000);
+  return d > 0 ? d : 0;
+}
+
+// ---------- risk scoring ----------
+function riskFor(records){
+  const count = records.length;
+  const total = records.reduce((s,r)=> s + (Number(r.outstandingAmount)||0), 0);
+  let tier = 'low';
+  if(count >= 3 || total >= 100000) tier = 'high';
+  else if(count >= 1) tier = 'med';
+  return { count, total, tier };
+}
+
+// ---------- render root ----------
+async function render(){
+  const app = document.getElementById('app');
+  if(!session){
+    app.innerHTML = await renderAuth();
+    return;
+  }
+  app.innerHTML = await renderShell();
+}
+function esc(s){ return (s||'').toString().replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+// ============================================================
+// AUTH SCREEN
+// ============================================================
+async function renderAuth(){
+  const msg = flashMsg;
+  flashMsg = null;
+  return `
+  <div class="login-wrap">
+    <div class="login-left">
+      <div>
+        <div class="brand"><div class="mark">RT</div>RentTrust</div>
+        <div class="login-tag">The shared registry rental businesses use to vet customers <em>before</em> handing over assets.</div>
+        <div class="feature-list">
+          <div class="f"><div class="ico">①</div><div><b>Verified dealer network</b>Every account is reviewed by an admin before it can search or file reports.</div></div>
+          <div class="f"><div class="ico">②</div><div><b>Evidence-backed reports</b>Address, ID proof and documentation are attached to every record.</div></div>
+          <div class="f"><div class="ico">③</div><div><b>Instant risk lookup</b>Check a mobile number, GSTIN or company name before you approve a rental.</div></div>
+        </div>
+      </div>
+      <div class="login-foot">
+        RECORDS ARE MEMBER-SUBMITTED AND UNVERIFIED UNTIL REVIEWED.<br>
+        NOT A CREDIT BUREAU. INDEPENDENTLY VERIFY BEFORE ANY BUSINESS DECISION.
+        <div class="install-link" style="color:#7FA0FF;" onclick="showInstallHelp()">📱 Add RentTrust to your home screen</div>
+      </div>
+    </div>
+    <div class="login-right">
+      <div class="auth-card">
+        <div class="tabs">
+          <div class="tab ${authTab==='login'?'active':''}" onclick="authTab='login'; render()">Log in</div>
+          <div class="tab ${authTab==='register'?'active':''}" onclick="authTab='register'; render()">Register as dealer</div>
+        </div>
+        ${msg ? `<div class="msg ${msg.type}">${esc(msg.text)}</div>` : ''}
+        ${usingFallbackStorage ? `<div class="msg info">Running without persistent storage (opened outside the Claude artifact preview) — data will reset on page reload.</div>` : ''}
+        ${authTab === 'login' ? `
+          <h2>Welcome back</h2>
+          <div class="hint">Dealers and admin use the same form.</div>
+          <label>Email</label>
+          <input id="loginEmail" type="email" placeholder="you@company.com">
+          <label>Password</label>
+          <input id="loginPass" type="password" placeholder="••••••••">
+          <button class="btn full" onclick="doLogin()">Log in</button>
+          <div class="install-link" onclick="authTab='forgot'; render()">Forgot password?</div>
+          <div class="hint" style="margin-top:14px;">Admin demo login: ${ADMIN_EMAIL} / ${ADMIN_PASS}</div>
+        ` : authTab === 'forgot' ? `
+          <h2>Reset your password</h2>
+          <div class="hint">Enter your registered dealer email and GSTIN to verify it's you, then set a new password. (This demo resets immediately — a production version would email you a one-time link instead.)</div>
+          <label>Registered email</label>
+          <input id="frEmail" type="email" placeholder="you@company.com">
+          <label>GSTIN on file</label>
+          <input id="frGst" placeholder="22AAAAA0000A1Z5">
+          <label>New password</label>
+          <input id="frPass" type="password" placeholder="New password">
+          <label>Confirm new password</label>
+          <input id="frPass2" type="password" placeholder="Confirm new password">
+          <button class="btn full" onclick="doResetPassword()">Reset password</button>
+          <div class="install-link" onclick="authTab='login'; render()">Back to log in</div>
+        ` : `
+          <h2>Register your rental company</h2>
+          <div class="hint">An admin reviews new dealers before they can search or file records.</div>
+          <label>Contact name<span class="req">*</span></label>
+          <input id="regName" placeholder="Full name">
+          <label>Company name<span class="req">*</span></label>
+          <input id="regCompany" placeholder="Company / trade name">
+          <div class="row2">
+            <div><label>Email<span class="req">*</span></label><input id="regEmail" type="email" placeholder="you@company.com"></div>
+            <div><label>Password<span class="req">*</span></label><input id="regPass" type="password" placeholder="Create a password"></div>
+          </div>
+          <div class="row2">
+            <div><label>GSTIN<span class="req">*</span></label><input id="regGst" placeholder="22AAAAA0000A1Z5"></div>
+            <div><label>City<span class="req">*</span></label><input id="regCity" placeholder="City"></div>
+          </div>
+          <button class="btn full" onclick="doRegister()">Submit for approval</button>
+        `}
+      </div>
+    </div>
+  </div>`;
+}
+
+async function doResetPassword(){
+  try{
+    const email = document.getElementById('frEmail').value.trim().toLowerCase();
+    const gst = document.getElementById('frGst').value.trim().toUpperCase();
+    const pass = document.getElementById('frPass').value;
+    const pass2 = document.getElementById('frPass2').value;
+    if(!email || !gst || !pass || !pass2){ flashMsg={type:'err',text:'Fill in every field to reset your password.'}; return render(); }
+    if(pass !== pass2){ flashMsg={type:'err',text:'The two passwords don\'t match.'}; return render(); }
+    if(pass.length < 4){ flashMsg={type:'err',text:'Choose a password at least 4 characters long.'}; return render(); }
+    const dealers = await getDealers();
+    const d = dealers.find(x=>x.email===email && x.gst===gst);
+    if(!d){ flashMsg={type:'err',text:'No dealer account matches that email and GSTIN combination.'}; return render(); }
+    d.password = pass;
+    await saveList('dealers', dealers);
+    await addAudit(d.company, 'PASSWORD_RESET', 'Dealer reset their password');
+    authTab = 'login';
+    flashMsg = {type:'ok', text:'Password reset. Log in with your new password.'};
+    render();
+  }catch(err){
+    flashMsg = {type:'err', text:'Reset failed: '+err.message};
+    render();
+  }
+}
+
+async function doLogin(){
+  try{
+    const email = document.getElementById('loginEmail').value.trim().toLowerCase();
+    const pass = document.getElementById('loginPass').value;
+    if(!email || !pass){ flashMsg={type:'err',text:'Enter email and password.'}; return render(); }
+
+    if(email === ADMIN_EMAIL && pass === ADMIN_PASS){
+      session = { type:'admin', name:'Admin' };
+      view = 'pending-dealers';
+      await addAudit('admin', 'LOGIN', 'Admin logged in');
+      return render();
+    }
+    const dealers = await getDealers();
+    const d = dealers.find(x=>x.email===email);
+    if(!d || d.password !== pass){ flashMsg={type:'err',text:'No account matches that email and password.'}; return render(); }
+    if(d.status === 'pending'){ flashMsg={type:'info',text:'Your registration is still awaiting admin approval. You can log in once approved.'}; return render(); }
+    if(d.status === 'rejected'){ flashMsg={type:'err',text:'This account was not approved. Contact the platform admin.'}; return render(); }
+    session = { type:'dealer', ...d };
+    view = 'search';
+    await addAudit(d.company, 'LOGIN', 'Dealer logged in');
+    render();
+  }catch(err){
+    flashMsg = {type:'err', text:'Login failed: '+err.message};
+    render();
+  }
+}
+
+async function doRegister(){
+  try{
+    const name = document.getElementById('regName').value.trim();
+    const company = document.getElementById('regCompany').value.trim();
+    const email = document.getElementById('regEmail').value.trim().toLowerCase();
+    const pass = document.getElementById('regPass').value;
+    const gst = document.getElementById('regGst').value.trim().toUpperCase();
+    const city = document.getElementById('regCity').value.trim();
+    if(!name || !company || !email || !pass || !gst || !city){
+      flashMsg={type:'err',text:'Name, company, email, password, GSTIN and city are all required.'}; return render();
+    }
+    const gstPattern = /^[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z]{1}[1-9A-Z]{1}Z[0-9A-Z]{1}$/;
+    if(!gstPattern.test(gst)){
+      flashMsg={type:'err',text:'That GSTIN doesn\'t look valid — it should be 15 characters, e.g. 22AAAAA0000A1Z5.'}; return render();
+    }
+
+    const dealers = await getDealers();
+    if(email === ADMIN_EMAIL || dealers.some(d=>d.email===email)){
+      flashMsg={type:'err',text:'An account with that email already exists.'}; return render();
+    }
+    if(dealers.some(d=>d.gst===gst)){
+      flashMsg={type:'err',text:'A dealer account is already registered with that GSTIN.'}; return render();
+    }
+    const rec = { id: uid('D'), name, company, email, password: pass, gst, city, status:'pending', createdAt: new Date().toISOString() };
+    dealers.push(rec);
+    await saveList('dealers', dealers);
+    await addAudit(company, 'REGISTER', 'New dealer registered, awaiting approval');
+    authTab = 'login';
+    flashMsg = {type:'ok', text:'Registered. An admin will review your account before you can log in.'};
+    render();
+  }catch(err){
+    flashMsg = {type:'err', text:'Registration failed: '+err.message};
+    render();
+  }
+}
+
+function logout(){
+  addAudit(session.type==='admin'?'admin':session.company, 'LOGOUT', 'Logged out');
+  session = null;
+  render();
+}
+
+// ============================================================
+// APP SHELL
+// ============================================================
+async function renderShell(){
+  const isAdmin = session.type === 'admin';
+  const hasAdminAccess = isAdmin || (session.type==='dealer' && session.isAdminDelegate);
+  const navDealer = [
+    ['search','01','Search registry'],
+    ['report','02','File a defaulter'],
+    ['mine','03','My reports'],
+  ];
+  const navAdmin = [
+    ['pending-dealers','01','Pending dealers'],
+    ['all-dealers','02','All dealers'],
+    ['all-records','03','All records'],
+    ['audit','04','Audit log'],
+  ];
+  let nav = [];
+  if(session.type === 'dealer') nav = nav.concat(navDealer);
+  if(hasAdminAccess) nav = nav.concat(navAdmin);
+  const dealerBadge = !isAdmin ? `<span class="badge ${session.status==='approved'?'approved':'pending'}">${esc(session.status)}</span>${session.isAdminDelegate?' <span class="badge admin">admin access</span>':''}` : `<span class="badge admin">admin</span>`;
+
+  let body = '';
+  if(view==='pending-dealers' && hasAdminAccess) body = await viewPendingDealers();
+  else if(view==='all-dealers' && hasAdminAccess) body = await viewAllDealers();
+  else if(view==='all-records' && hasAdminAccess) body = await viewAllRecords();
+  else if(view==='audit' && hasAdminAccess) body = await viewAudit();
+  else if(view==='search' && session.type==='dealer') body = await viewDealerSearch();
+  else if(view==='report' && session.type==='dealer') body = await viewDealerReport();
+  else if(view==='mine' && session.type==='dealer') body = await viewDealerMine();
+  else body = await (session.type==='dealer' ? viewDealerSearch() : viewPendingDealers());
+
+  return `
+  <div class="shell">
+    <div class="topbar">
+      <div class="brand"><div class="mark">RT</div>RentTrust <small>defaulter registry</small></div>
+      <div class="who">
+        <span>${esc(isAdmin ? 'Platform Admin' : session.company)}</span>
+        ${dealerBadge}
+        <button onclick="showInstallHelp()">📱 Install app</button>
+        <button onclick="logout()">Log out</button>
+      </div>
+    </div>
+    <div class="body-area">
+      <div class="sidebar">
+        ${nav.map(([key,n,label])=>`<div class="nav-item ${view===key?'active':''}" onclick="view='${key}'; render()"><span class="n">${n}</span>${esc(label)}</div>`).join('')}
+      </div>
+      <div class="main">${body}</div>
+    </div>
+  </div>`;
+}
+
+// ============================================================
+// ADMIN VIEWS
+// ============================================================
+async function viewPendingDealers(){
+  const dealers = (await getDealers()).filter(d=>d.status==='pending');
+  return `
+  <h1>Pending dealers</h1>
+  <p class="subtle">Approve dealers you've verified are real rental businesses. Approved dealers can search and file defaulter reports.</p>
+  ${dealers.length===0 ? `<div class="empty">No pending registrations.</div>` : dealers.map(d=>`
+    <div class="card">
+      <div class="card-head">
+        <div><h3>${esc(d.company)}</h3><div class="meta">${esc(d.name)} · ${esc(d.email)} ${d.city?('· '+esc(d.city)):''} ${d.gst?('· GST '+esc(d.gst)):''}</div></div>
+        <span class="tag status-pending">pending</span>
+      </div>
+      <div class="card-actions">
+        <button class="btn small ok" onclick="approveDealer('${d.id}')">Approve</button>
+        <button class="btn small danger" onclick="rejectDealer('${d.id}')">Reject</button>
+      </div>
+    </div>
+  `).join('')}`;
+}
+async function approveDealer(id){
+  const dealers = await getDealers();
+  const d = dealers.find(x=>x.id===id);
+  if(d){ d.status='approved'; await saveList('dealers', dealers); await addAudit('admin','APPROVE_DEALER', d.company); }
+  render();
+}
+async function rejectDealer(id){
+  const dealers = await getDealers();
+  const d = dealers.find(x=>x.id===id);
+  if(d){ d.status='rejected'; await saveList('dealers', dealers); await addAudit('admin','REJECT_DEALER', d.company); }
+  render();
+}
+async function viewAllDealers(){
+  const dealers = await getDealers();
+  return `
+  <h1>All dealers</h1>
+  <p class="subtle">${dealers.length} registered. Approved dealers can optionally be granted admin access — they'll then also see the Admin section (pending dealers, all records, audit log) alongside their normal dealer tools.</p>
+  <table><thead><tr><th>Company</th><th>Contact</th><th>Email</th><th>City</th><th>GSTIN</th><th>Status</th><th>Admin access</th></tr></thead><tbody>
+    ${dealers.map(d=>`<tr>
+      <td>${esc(d.company)}</td><td>${esc(d.name)}</td><td>${esc(d.email)}</td><td>${esc(d.city||'—')}</td><td>${esc(d.gst||'—')}</td>
+      <td><span class="tag status-${d.status==='approved'?'verified':d.status==='rejected'?'disputed':'pending'}">${esc(d.status)}</span></td>
+      <td>${d.status==='approved'
+          ? `<button class="btn small ${d.isAdminDelegate?'danger':'ghost'}" onclick="toggleAdminAccess('${d.id}')">${d.isAdminDelegate?'Revoke':'Grant'}</button>${d.isAdminDelegate?' <span class="tag status-settled">admin access</span>':''}`
+          : '<span class="hint">Approve first</span>'}</td>
+    </tr>`).join('')}
+  </tbody></table>`;
+}
+async function toggleAdminAccess(id){
+  const dealers = await getDealers();
+  const d = dealers.find(x=>x.id===id);
+  if(d){
+    d.isAdminDelegate = !d.isAdminDelegate;
+    await saveList('dealers', dealers);
+    await addAudit('admin', d.isAdminDelegate ? 'GRANT_ADMIN_ACCESS' : 'REVOKE_ADMIN_ACCESS', d.company);
+  }
+  render();
+}
+async function viewAllRecords(){
+  const records = (await getDefaulters()).slice().sort((a,b)=> new Date(b.createdAt)-new Date(a.createdAt));
+  const pendingCount = records.filter(r=>r.status==='pending_review').length;
+  return `
+  <h1>All defaulter records</h1>
+  <p class="subtle">New reports start as "pending review" and stay invisible to other dealers' searches until you mark them Verified. ${records.length} records total${pendingCount?`, ${pendingCount} awaiting your review`:''}.</p>
+  ${records.length===0 ? `<div class="empty">No records filed yet.</div>` : records.map(r=>recordCard(r, true)).join('')}`;
+}
+async function setRecordStatus(id, status){
+  const records = await getDefaulters();
+  const r = records.find(x=>x.id===id);
+  if(r){ r.status = status; await saveList('defaulters', records); await addAudit(session.type==='admin'?'admin':session.company, 'STATUS_CHANGE', `${r.customerName} → ${status}`); }
+  render();
+}
+async function viewAudit(){
+  const log = await getAudit();
+  return `
+  <h1>Audit log</h1>
+  <p class="subtle">Every login, registration and record action, most recent first.</p>
+  <table><thead><tr><th>When</th><th>Actor</th><th>Action</th><th>Details</th></tr></thead><tbody>
+    ${log.map(l=>`<tr><td>${new Date(l.ts).toLocaleString('en-IN')}</td><td>${esc(l.actor)}</td><td><span class="tag status-verified">${esc(l.action)}</span></td><td>${esc(l.details)}</td></tr>`).join('')}
+  </tbody></table>
+  ${log.length===0?'<div class="empty">No activity yet.</div>':''}`;
+}
+
+// ============================================================
+// DEALER VIEWS
+// ============================================================
+async function viewDealerSearch(){
+  return `
+  <h1>Search the registry</h1>
+  <p class="subtle">Check a customer by mobile number, GSTIN or company name before you approve a rental.</p>
+  <div class="search-bar">
+    <input id="searchQ" placeholder="Mobile number, GSTIN, or company name" onkeydown="if(event.key==='Enter') runSearch()">
+    <button class="btn" onclick="runSearch()">Search</button>
+  </div>
+  <div id="searchResults">${await searchResultsHtml('')}</div>
+  `;
+}
+async function runSearch(){
+  const q = document.getElementById('searchQ').value;
+  document.getElementById('searchResults').innerHTML = await searchResultsHtml(q);
+}
+async function searchResultsHtml(q){
+  if(!q || !q.trim()) return `<div class="empty">Enter a mobile number, GSTIN or company name to search.</div>`;
+  const query = q.trim().toLowerCase();
+  const all = await getDefaulters();
+  const rawMatches = all.filter(r =>
+    (r.mobile||'').includes(query) ||
+    (r.gst||'').toLowerCase().includes(query) ||
+    (r.companyName||'').toLowerCase().includes(query) ||
+    (r.customerName||'').toLowerCase().includes(query)
+  );
+  // Only admin-approved records are visible in the shared registry search.
+  const matches = rawMatches.filter(r => r.status !== 'pending_review');
+  const pendingCount = rawMatches.length - matches.length;
+  if(matches.length===0){
+    return `<div class="empty">No approved records found for "${esc(q)}". Nothing reported doesn't guarantee low risk — verify independently.</div>
+    ${pendingCount>0 ? `<div class="msg info" style="margin-top:12px;">${pendingCount} matching report(s) are filed but still awaiting admin verification, so they aren't shown yet.</div>` : ''}`;
+  }
+  const risk = riskFor(matches);
+  return `
+  <div class="stat-row">
+    <div class="stat"><div class="num">${matches.length}</div><div class="lab">Verified reports found</div></div>
+    <div class="stat"><div class="num">${fmtAmt(risk.total)}</div><div class="lab">Total outstanding</div></div>
+    <div class="stat"><div class="num" style="color:var(--risk-${risk.tier})">${risk.tier.toUpperCase()}</div><div class="lab">Risk tier</div></div>
+  </div>
+  ${pendingCount>0 ? `<div class="msg info">${pendingCount} additional matching report(s) are awaiting admin verification and aren't shown here yet.</div>` : ''}
+  ${matches.map(r=>recordCard(r,false)).join('')}
+  `;
+}
+
+async function viewDealerReport(){
+  return `
+  <h1>File a defaulter report</h1>
+  <p class="subtle">Only report customers with a genuine unpaid balance and documentation to back it up. False reports can create legal liability for you.</p>
+  <div class="card">
+    <label>Customer name</label>
+    <input id="fCustomer" placeholder="Full name">
+    <div class="row2">
+      <div><label>Customer company (if B2B)</label><input id="fCompany" placeholder="Optional"></div>
+      <div><label>GSTIN</label><input id="fGst" placeholder="Optional"></div>
+    </div>
+    <div class="row2">
+      <div><label>PAN</label><input id="fPan" placeholder="Stored masked, optional"></div>
+      <div><label>Mobile number</label><input id="fMobile" placeholder="10-digit mobile"></div>
+    </div>
+    <div class="row2">
+      <div><label>Email</label><input id="fEmail" placeholder="Optional"></div>
+      <div><label>City / State</label><input id="fCity" placeholder="e.g. Chennai, Tamil Nadu"></div>
+    </div>
+    <label>Customer address</label>
+    <textarea id="fAddress" placeholder="Full residential / business address as on record"></textarea>
+    <div class="row2">
+      <div><label>Product rented</label><input id="fProduct" placeholder="e.g. DSLR camera kit"></div>
+      <div><label>Invoice number</label><input id="fInvoice" placeholder="Optional"></div>
+    </div>
+    <div class="row2">
+      <div><label>Rental start date</label><input id="fStart" type="date"></div>
+      <div><label>Rental end date</label><input id="fEnd" type="date"></div>
+    </div>
+    <div class="row2">
+      <div><label>Outstanding amount (₹)</label><input id="fAmount" type="number" min="0" placeholder="0"></div>
+      <div><label>Evidence link (optional)</label><input id="fLink" placeholder="Drive/Dropbox link to agreement/invoice"></div>
+    </div>
+    <label>Evidence notes</label>
+    <textarea id="fNotes" placeholder="Describe the agreement, communication attempts, and what documentation you hold (agreement, invoice, delivery proof, notices sent)."></textarea>
+
+    <label>Supporting documents</label>
+    <input id="fDocs" type="file" accept="image/*,application/pdf" multiple onchange="previewDocs(event)">
+    <div class="hint" style="margin-top:6px;">Add photos of the rental agreement, invoice, or delivery proof. Images are previewed below; PDFs show as a file chip. Each is compressed/stored with the record.</div>
+    <div id="docsPreviewWrap" class="doc-grid"></div>
+
+    <label>Location / ID proof details</label>
+    <input id="fProofDetails" placeholder="e.g. Aadhaar card, electricity bill, office ID — dated Mar 2026">
+
+    <label>Location / ID proof photo(s)</label>
+    <input id="fProofPhoto" type="file" accept="image/*" multiple onchange="previewProofPhoto(event)">
+    <div class="hint" style="margin-top:6px;">Add one or more photos (front/back of ID, address proof, etc). Each is compressed automatically — keep originals under ~4MB.</div>
+    <div id="proofPreviewWrap" class="doc-grid"></div>
+
+    <button class="btn full" onclick="submitReport()">Submit report</button>
+  </div>
+  `;
+}
+
+let pendingDocs = [];   // [{name, type, dataUrl}]
+function fileToDataUrl(file){
+  return new Promise((resolve, reject)=>{
+    const reader = new FileReader();
+    reader.onerror = () => reject(reader.error);
+    reader.onload = () => resolve(reader.result);
+    reader.readAsDataURL(file);
+  });
+}
+function docChip(doc, idx){
+  if(doc.type.startsWith('image/')){
+    return `<div class="doc-chip"><img src="${doc.dataUrl}" onclick="openDocPreview('${doc.dataUrl.replace(/'/g,"")}')"><div class="doc-chip-name">${esc(doc.name)}</div><button class="doc-chip-x" onclick="removeDoc(${idx})">&times;</button></div>`;
+  }
+  return `<div class="doc-chip doc-chip-file" onclick="openDocPreview('${doc.dataUrl.replace(/'/g,"")}')"><div class="doc-chip-ico">PDF</div><div class="doc-chip-name">${esc(doc.name)}</div><button class="doc-chip-x" onclick="removeDoc(event||window.event, ${idx})">&times;</button></div>`;
+}
+function renderDocsPreview(){
+  const wrap = document.getElementById('docsPreviewWrap');
+  if(!wrap) return;
+  wrap.innerHTML = pendingDocs.map((d,i)=>docChip(d,i)).join('');
+}
+async function previewDocs(evt){
+  const files = Array.from(evt.target.files || []);
+  const wrap = document.getElementById('docsPreviewWrap');
+  wrap.innerHTML = `<div class="hint">Processing ${files.length} file(s)…</div>`;
+  for(const file of files){
+    try{
+      let dataUrl;
+      if(file.type.startsWith('image/')){
+        dataUrl = await readAndCompressImage(file, 700, 0.65);
+      } else {
+        dataUrl = await fileToDataUrl(file);
+      }
+      pendingDocs.push({ name: file.name, type: file.type || 'application/octet-stream', dataUrl });
+    }catch(e){ /* skip file that failed to read */ }
+  }
+  renderDocsPreview();
+}
+function removeDoc(idx){
+  pendingDocs.splice(idx,1);
+  renderDocsPreview();
+}
+function openDocPreview(dataUrl){
+  const w = window.open('');
+  if(w){
+    if(dataUrl.startsWith('data:image/')){
+      w.document.write(`<title>Document preview</title><body style="margin:0;background:#111;display:flex;align-items:center;justify-content:center;min-height:100vh;"><img src="${dataUrl}" style="max-width:100%;max-height:100vh;"></body>`);
+    } else {
+      w.location = dataUrl;
+    }
+  }
+}
+
+let pendingProofPhotos = [];   // [dataUrl, ...]
+function readAndCompressImage(file, maxWidth, quality){
+  return new Promise((resolve, reject)=>{
+    const reader = new FileReader();
+    reader.onerror = () => reject(reader.error);
+    reader.onload = () => {
+      const img = new Image();
+      img.onerror = () => reject(new Error('Could not read image'));
+      img.onload = () => {
+        const scale = Math.min(1, maxWidth / img.width);
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.round(img.width * scale);
+        canvas.height = Math.round(img.height * scale);
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+        resolve(canvas.toDataURL('image/jpeg', quality));
+      };
+      img.src = reader.result;
+    };
+    reader.readAsDataURL(file);
+  });
+}
+function renderProofPreview(){
+  const wrap = document.getElementById('proofPreviewWrap');
+  if(!wrap) return;
+  wrap.innerHTML = pendingProofPhotos.map((url,i)=>`
+    <div class="doc-chip">
+      <img src="${url}" onclick="openDocPreview('${url.replace(/'/g,"")}')">
+      <button class="doc-chip-x" onclick="removeProofPhoto(${i})">&times;</button>
+    </div>`).join('');
+}
+async function previewProofPhoto(evt){
+  const files = Array.from(evt.target.files || []);
+  const wrap = document.getElementById('proofPreviewWrap');
+  if(files.length===0) return;
+  wrap.innerHTML = `<div class="hint">Compressing ${files.length} image(s)…</div>`;
+  for(const file of files){
+    try{
+      const dataUrl = await readAndCompressImage(file, 480, 0.6);
+      pendingProofPhotos.push(dataUrl);
+    }catch(e){ /* skip unreadable file */ }
+  }
+  renderProofPreview();
+}
+function removeProofPhoto(idx){
+  pendingProofPhotos.splice(idx,1);
+  renderProofPreview();
+}
+
+async function submitReport(){
+  const get = id=>document.getElementById(id).value.trim();
+  const customerName = get('fCustomer');
+  const mobile = get('fMobile');
+  const amount = get('fAmount');
+  if(!customerName || !mobile || !amount){
+    alert('Customer name, mobile number and outstanding amount are required.'); return;
+  }
+  const gst = get('fGst').toUpperCase();
+  const normMobile = mobile.replace(/\D/g,'');
+  const all = await getDefaulters();
+  const dup = all.find(r =>
+    r.status !== 'disputed' && (
+      (normMobile && r.mobile.replace(/\D/g,'') === normMobile) ||
+      (gst && r.gst && r.gst.toUpperCase() === gst)
+    )
+  );
+  if(dup){
+    alert(
+      `A report for this customer already exists (filed by ${dup.reportedByCompany}, status: ${dup.status.replace('_',' ')}).\n\n` +
+      `Duplicate entries for the same mobile number or GSTIN aren't allowed. Use "Search the registry" to view the existing record instead — ` +
+      `if it needs updating, contact the platform admin.`
+    );
+    return;
+  }
+  const rec = {
+    id: uid('R'),
+    reportedById: session.id,
+    reportedByCompany: session.company,
+    customerName, companyName: get('fCompany'), gst, pan: get('fPan'),
+    mobile, email: get('fEmail'), cityState: get('fCity'), address: get('fAddress'),
+    product: get('fProduct'), invoiceNumber: get('fInvoice'),
+    startDate: get('fStart'), endDate: get('fEnd'),
+    outstandingAmount: amount, evidenceLink: get('fLink'), evidenceNotes: get('fNotes'),
+    proofDetails: get('fProofDetails'), proofPhotos: pendingProofPhotos.slice(),
+    documents: pendingDocs.slice(),
+    status: 'pending_review', createdAt: new Date().toISOString(),
+  };
+  all.push(rec);
+  try{
+    await saveList('defaulters', all);
+  }catch(e){
+    alert('Could not save — the record (likely a photo/document) may be too large. Try smaller files.');
+    return;
+  }
+  pendingProofPhotos = [];
+  pendingDocs = [];
+  await addAudit(session.company, 'FILE_REPORT', `${customerName} — ${fmtAmt(amount)}`);
+  view = 'mine';
+  flashMsg = {type:'ok', text:'Report submitted. It will appear in the shared search once an admin verifies it.'};
+  render();
+}
+
+async function viewDealerMine(){
+  const all = (await getDefaulters()).filter(r=>r.reportedById===session.id).sort((a,b)=>new Date(b.createdAt)-new Date(a.createdAt));
+  return `
+  <h1>My reports</h1>
+  <p class="subtle">Records you've filed. Mark a report settled once the customer pays.</p>
+  ${all.length===0 ? `<div class="empty">You haven't filed any reports yet.</div>` : all.map(r=>recordCard(r,false,true)).join('')}
+  `;
+}
+async function markSettled(id){
+  await setRecordStatus(id, 'settled');
+}
+
+// ---------- shared record card renderer ----------
+function recordCard(r, adminControls, ownerControls){
+  const overdue = daysOverdue(r.endDate);
+  const riskLabel = overdue > 60 ? 'high' : overdue > 15 ? 'med' : 'low';
+  return `
+  <div class="card risk-${riskLabel}">
+    <div class="card-head">
+      <div>
+        <h3>${esc(r.customerName)} ${r.companyName?`· ${esc(r.companyName)}`:''}</h3>
+        <div class="meta">Reported by ${esc(r.reportedByCompany)} · filed ${fmtDate(r.createdAt)}</div>
+      </div>
+      <span class="tag status-${r.status.replace('_review','').replace('pending','pending')}">${esc(r.status.replace('_',' '))}</span>
+    </div>
+    <div class="grid-fields">
+      <div><b>Mobile</b>${esc(r.mobile||'—')}</div>
+      <div><b>GSTIN</b>${esc(r.gst||'—')}</div>
+      <div><b>PAN</b>${esc(maskPan(r.pan))}</div>
+      <div><b>City / State</b>${esc(r.cityState||'—')}</div>
+      <div><b>Product</b>${esc(r.product||'—')}</div>
+      <div><b>Invoice #</b>${esc(r.invoiceNumber||'—')}</div>
+      <div><b>Rental period</b>${fmtDate(r.startDate)} → ${fmtDate(r.endDate)}</div>
+      <div><b>Days overdue</b>${overdue}</div>
+      <div><b>Outstanding</b><span class="amount">${fmtAmt(r.outstandingAmount)}</span></div>
+    </div>
+    ${r.address ? `<div class="evidence-note"><b>Address:</b> ${esc(r.address)}</div>` : ''}
+    ${r.evidenceNotes ? `<div class="evidence-note">${esc(r.evidenceNotes)}</div>` : ''}
+    ${r.evidenceLink ? `<div class="evidence-note">Evidence: <a href="${esc(r.evidenceLink)}" target="_blank" rel="noopener">${esc(r.evidenceLink)}</a></div>` : ''}
+    ${(r.documents && r.documents.length) ? `
+      <div class="evidence-note">
+        <b>Supporting documents (${r.documents.length}):</b>
+        <div class="doc-grid" style="margin-top:8px;">
+          ${r.documents.map(d => d.type && d.type.startsWith('image/')
+            ? `<div class="doc-chip" onclick="openDocPreview('${d.dataUrl.replace(/'/g,"")}')"><img src="${d.dataUrl}"><div class="doc-chip-name">${esc(d.name)}</div></div>`
+            : `<div class="doc-chip doc-chip-file" onclick="openDocPreview('${d.dataUrl.replace(/'/g,"")}')"><div class="doc-chip-ico">PDF</div><div class="doc-chip-name">${esc(d.name)}</div></div>`
+          ).join('')}
+        </div>
+      </div>` : ''}
+    ${(r.proofDetails || (r.proofPhotos && r.proofPhotos.length)) ? `
+      <div class="evidence-note">
+        <b>Location / ID proof:</b> ${esc(r.proofDetails || 'Photo(s) on file, no description given.')}
+        ${(r.proofPhotos && r.proofPhotos.length) ? `
+          <div class="doc-grid" style="margin-top:8px;">
+            ${r.proofPhotos.map(url => `<div class="doc-chip" onclick="openDocPreview('${url.replace(/'/g,"")}')"><img src="${url}"></div>`).join('')}
+          </div>` : ''}
+      </div>` : ''}
+    ${adminControls ? `
+      <div class="card-actions">
+        <button class="btn small ok" onclick="setRecordStatus('${r.id}','verified')">Mark verified</button>
+        <button class="btn small danger" onclick="setRecordStatus('${r.id}','disputed')">Mark disputed</button>
+        <button class="btn small ghost" onclick="setRecordStatus('${r.id}','settled')">Mark settled</button>
+      </div>` : ''}
+    ${ownerControls && r.status!=='settled' ? `
+      <div class="card-actions">
+        <button class="btn small ok" onclick="markSettled('${r.id}')">Mark as settled (customer paid)</button>
+      </div>` : ''}
+  </div>`;
+}
+
+function isStandalone(){
+  return window.matchMedia && window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+}
+function detectPlatform(){
+  const ua = navigator.userAgent || '';
+  if(/iPhone|iPad|iPod/.test(ua)) return 'ios';
+  if(/Android/.test(ua)) return 'android';
+  return 'other';
+}
+function showInstallHelp(){
+  const platform = detectPlatform();
+  let body;
+  if(platform === 'ios'){
+    body = `
+      <ol>
+        <li>Open this page in <b>Safari</b> (not Chrome — iOS requires Safari for this).</li>
+        <li>Tap the <b>Share</b> icon (square with an arrow) in the toolbar.</li>
+        <li>Scroll down and tap <b>Add to Home Screen</b>.</li>
+        <li>Tap <b>Add</b> — RentTrust now opens full-screen from your home screen, like an app.</li>
+      </ol>`;
+  } else if(platform === 'android'){
+    body = `
+      <ol>
+        <li>Open this page in <b>Chrome</b>.</li>
+        <li>Tap the <b>⋮ menu</b> (top right).</li>
+        <li>Tap <b>Add to Home screen</b> (or <b>Install app</b> if Chrome offers it directly).</li>
+        <li>Confirm — RentTrust now opens full-screen from your home screen, like an app.</li>
+      </ol>`;
+  } else {
+    body = `
+      <p>Open this page on your phone (in Safari on iPhone, or Chrome on Android) to add it to your home screen as an app icon:</p>
+      <p><b>iPhone:</b> Share icon → Add to Home Screen.<br><b>Android:</b> ⋮ menu → Add to Home screen.</p>`;
+  }
+  const overlay = document.createElement('div');
+  overlay.className = 'modal-overlay';
+  overlay.onclick = (e)=>{ if(e.target === overlay) overlay.remove(); };
+  overlay.innerHTML = `
+    <div class="modal-box">
+      <h3>Install RentTrust on your phone</h3>
+      <div class="modal-body">${body}</div>
+      <button class="btn full" onclick="this.closest('.modal-overlay').remove()">Got it</button>
+    </div>`;
+  document.body.appendChild(overlay);
+}
+
+render();
+</script>
+</body>
+</html>
